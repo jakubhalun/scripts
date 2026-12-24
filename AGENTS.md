@@ -19,6 +19,8 @@
 ## Code style
 
 - Write all comments, variable names, function names, and identifiers in English, regardless of the language of the user prompt.
+- Use American English for documentation, code comments, and all English text users see in the application, including labels, prompts, and error messages.
+- In English, avoid en dashes (U+2013) and em dashes (U+2014). Use an ASCII hyphen (`-`), a comma, or a separate sentence as appropriate.
 - Do not add obvious comments that only repeat what the code already says.
 - Do not add comments addressed to the user that explain what you just changed.
 - Prefer self-explanatory code over excessive comments.
@@ -55,7 +57,8 @@
 
 ## Git and repository operations
 
-- **No Auto-Committing:** NEVER attempt to commit, push, or stash changes on your own. Only provide the code or shell commands. Leave all Git operations and version control management strictly to the user.
+- You may create branches, stage changes, commit, push, and open pull requests.
+- Merge a pull request or enable auto-merge only if the owner explicitly asks you to merge that specific pull request. If completing the task requires a merge and the owner has not explicitly requested it, stop and wait for their decision.
 - Be careful with destructive operations.
 - Do not suggest or generate commands that rewrite history, force-push, delete branches, delete tags, or remove files unless the user explicitly asks for that.
 - Before generating commands that modify a repository, prefer safer variants where possible.
